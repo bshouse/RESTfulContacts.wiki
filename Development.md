@@ -6,3 +6,6 @@
 5. Create a set of tests in org.bshouse.wsdb.test (using ContactApiTest as a model)
 6. Create your Single-Page Application (SPA) (using WEB-INF/jsp/index.jsp as a model)
 7. Update org.bshouse.wsdb.common.ResolutionUrl by setting the INDEX_JSP variable to point to your new JSP
+
+#Browse the Database
+java -classpath hsqldb.jar:sqltool.jar org.hsqldb.util.DatabaseManagerSwing
